@@ -1,0 +1,16 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "youtube project",
+  "license": "ISC",
+  "author": "abdul rehman",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "axios": "^1.22.0",
+    "nodemon": "^3.1.14"
+  }
+}
